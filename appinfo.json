@@ -1,0 +1,13 @@
+{
+    "id": "com.mostTV.app",
+    "version": "1.0.0",
+    "vendor": "most",
+    "type": "mostTV",
+    "main": "index.html",
+    "title": "webmost",
+    "icon": "icon.png",
+    "requiredPermissions": [
+        "time.query",
+        "activity.operation"
+    ]
+}
